@@ -176,7 +176,10 @@ cython_debug/
 train/
 train_split/ 
 model.pth
+runs/
 test/
 
 #Project BioMedic Image
 /organ-all-mnist-DL20242025
+dataset/
+inference_dataset/
