@@ -183,3 +183,7 @@ test/
 /organ-all-mnist-DL20242025
 dataset/
 inference_dataset/
+model/
+modeltfjs/
+utils/
+model.tflite
